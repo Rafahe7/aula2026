@@ -20,7 +20,7 @@ for(int i=0; i<livro.length; i++){
         maisCaro = livro[i];
     }
 }
-//Fiz o mesmo para achar o mais barato, invertendo o > por < no for e trocando a variável maisCaro por mais Barato na estrutura do for
+//Fiz o mesmo para achar o mais barato, invertendo o > por < no for e trocando a variável maisCaro por maisBarato na estrutura do for
 Livros maisBarato = livro[0];
 for(int i=0; i<livro.length; i++){
     if(livro[i].getPreco()<maisBarato.getPreco()){
