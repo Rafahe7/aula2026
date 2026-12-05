@@ -11,7 +11,7 @@ public class Exercicio01 {
 
         for(int i = 0; i < aluno.length; i++){
 
-        System.out.println(aluno[i].getNome()+" - média: "+aluno[i].calcularMedia());
+        System.out.println(aluno[i].getNome()+" | média: "+aluno[i].calcularMedia());
         }
     }
 }
