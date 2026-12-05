@@ -23,7 +23,7 @@ public double getNota1(){
 public double getNota2(){
     return nota2;
 }
-//Já calcularMedia é um método utilizado no Main, então para o programar funcionar teria que mantê-lo
+//Já calcularMedia é um método utilizado no Main, então para o programa funcionar teria que mantê-lo
 public double calcularMedia(){
     return(nota1+nota2)/2;
 }
