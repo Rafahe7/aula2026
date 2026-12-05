@@ -12,6 +12,7 @@ public Aluno(String nome, double nota1, double nota2){
     this.nota1 = nota1;
     this.nota2 = nota2;
 }
+//Único getter que será necessário nesse exercício    
 public String getNome(){
     return nome;
 }
