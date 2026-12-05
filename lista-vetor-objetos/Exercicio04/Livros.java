@@ -12,11 +12,12 @@ public Livros(String nome, double preco){
     this.nome = nome;
 }
 
-//Getters
+//Getter
 public String getNome(){
     return nome;
 }    
-    
+
+//Método
 public double getPreco(){
     return preco;
 }
