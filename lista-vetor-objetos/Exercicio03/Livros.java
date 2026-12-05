@@ -12,9 +12,7 @@ public Livros(String nome, double preco){
     this.nome = nome;
 }
 
-public String getNome(){
-    return nome;
-}    
+//Tirei getNome porque não seria necessário nesse exercício  
     
 public double getPreco(){
     return preco;
