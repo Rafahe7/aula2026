@@ -18,16 +18,7 @@ public String getNome(){
     return nome;
 }
 
-//Como a aba de teste (Main) nesse exercício só usa o getNome, eu poderia não colocar os seguintes getters,
-//mas resolvi deixar para sinalizar que entendi a lógica com esse comentário, pois não influencia o resultado nesse caso
-public double getNota1(){
-    return nota1;
-}
-public double getNota2(){
-    return nota2;
-}
-
-//Já aqui é um método para calcular a média e não um getter, então teria que existir de qualquer forma pra lógica do Main funcionar
+//Já aqui é um método para calcular a média e não um getter
 public double calcularMedia(){
     return(nota1+nota2)/2;
 }
