@@ -1,3 +1,4 @@
+package Exercicio06;
 public class Alunos {
 
 //Atributos
@@ -20,4 +21,3 @@ public double calcularMedia(){
     return(nota1+nota2)/2;
 }
 }
-
