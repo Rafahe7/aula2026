@@ -8,8 +8,8 @@ private double preco;
     
 //Construtores
 public Livros(String nome, double preco){
-this.preco = preco;
-this.nome = nome;
+    this.preco = preco;
+    this.nome = nome;
 }
 
 //Getters
