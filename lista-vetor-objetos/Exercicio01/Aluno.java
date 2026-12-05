@@ -2,9 +2,9 @@ package ExerciciosValendoPonto;
 public class Aluno {
 
 //Atributos
-    private String nome;
-    private double nota1;
-    private double nota2;
+private String nome;
+private double nota1;
+private double nota2;
 
 //Construtores
 public Aluno(String nome, double nota1, double nota2){
