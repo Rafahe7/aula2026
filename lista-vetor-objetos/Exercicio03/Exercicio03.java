@@ -5,13 +5,12 @@ public static void main(String[] args) throws Exception {
 
 Livros[] livro = new Livros[5];
 
-
-//Sei que não precisava mas dei nome aos livros, porém sabia que o desafio tratava apenas sobre os valores
-livro[0]= new Livros("Vencendo os Desafios", 120.00);
-livro[1]= new Livros("O Mercado do Futuro", 90.00);
-livro[2]= new Livros("Manual do Junior", 62.20);
-livro[3]= new Livros("T-Intermediário", 90.00);
-livro[4]= new Livros("Boas Maneiras", 125.00);
+//Coloquei o valor de cada um dos 5 livros do vetor
+livro[0]= new Livros(120.00);
+livro[1]= new Livros(90.00);
+livro[2]= new Livros(62.20);
+livro[3]= new Livros(90.00);
+livro[4]= new Livros(125.00);
 
 //Criei as variáveis precoTotal e precoMedio para acumular os valores e dizer a média
 double precoTotal = 0.0;
@@ -26,6 +25,5 @@ precoMedio = precoTotal/livro.length;
 //Imprimi para ficar igual a saída que o exercício exigia
 System.out.printf("Total: R$ %.2f%n", precoTotal);
 System.out.printf("Preço médio: R$ %.2f%n", precoMedio);
-
 }
 }
