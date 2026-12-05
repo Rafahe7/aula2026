@@ -15,15 +15,7 @@ public Aluno(String nome, double nota1, double nota2){
 public String getNome(){
     return nome;
 }
-//Como a aba de teste (Main) nesse exercício só usa o getNome, eu poderia não colocar os seguintes getters,
-//mas resolvi deixar para sinalizar que entendi a lógica com esse comentário, pois não influencia o resultado nesse caso
-public double getNota1(){
-    return nota1;
-}
-public double getNota2(){
-    return nota2;
-}
-//Já calcularMedia é um método utilizado no Main, então para o programa funcionar teria que mantê-lo
+//"calcularMedia" é um método utilizado/chamado pelo Main nesse exercício, então é necessário para o programa funcionar
 public double calcularMedia(){
     return(nota1+nota2)/2;
 }
