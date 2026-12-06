@@ -17,7 +17,7 @@ double precoTotal = 0.0;
 double precoMedio = 0.0;
 
 //Criei um "for" para percorrer todas as posições do vetor para somar o preço total e depois encontrar a média
-for(int i=0; i<livro.length;i++){
+for(int i=0; i<livro.length; i++){
 precoTotal += livro[i].getPreco();
 }
 precoMedio = precoTotal/livro.length;
