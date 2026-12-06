@@ -3,14 +3,14 @@ public class Exercicio03 {
 
 public static void main(String[] args) throws Exception {
 
-Livros[] livro = new Livros[5];
+Livro[] livro = new Livro[5];
 
 //Coloquei o valor de cada um dos 5 livros do vetor
-livro[0]= new Livros(120.00);
-livro[1]= new Livros(90.00);
-livro[2]= new Livros(62.20);
-livro[3]= new Livros(90.00);
-livro[4]= new Livros(125.00);
+livro[0]= new Livro(120.00);
+livro[1]= new Livro(90.00);
+livro[2]= new Livro(62.20);
+livro[3]= new Livro(90.00);
+livro[4]= new Livro(125.00);
 
 //Criei as variáveis precoTotal e precoMedio para acumular os valores e dizer a média
 double precoTotal = 0.0;
