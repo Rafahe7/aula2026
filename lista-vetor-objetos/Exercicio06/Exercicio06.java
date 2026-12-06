@@ -32,9 +32,8 @@ String[] buscas = {"Severino", "Fernanda"};
 //depois com uma variável "int pos" chamamos por buscarPorNome, onde "buscas[i]" se refere aos nomes que colocamos no vetor "String[] buscas" que acabamos de criar
 for(int i = 0; i < buscas.length; i++){
     int pos = buscarPorNome(aluno, buscas[i]);
-    if(pos != -1){
-
 //Se achar os devidos nomes ao percorrer o vetor Aluno[], imprime uma mensagem e se não achar imprime outra, utilizando if e else
+    if(pos != -1){
         System.out.println(aluno[pos].getNome()+" | média: "+aluno[pos].calcularMedia());
     }else{
         System.out.println(buscas[i]+": aluno não encontrado");
