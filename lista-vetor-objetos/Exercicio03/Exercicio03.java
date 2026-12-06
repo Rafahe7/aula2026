@@ -12,7 +12,7 @@ livro[2]= new Livro(62.20);
 livro[3]= new Livro(90.00);
 livro[4]= new Livro(125.00);
 
-//Criei as variáveis precoTotal e precoMedio para acumular os valores e dizer a média
+//Criei as variáveis precoTotal e precoMedio com início 0
 double precoTotal = 0.0;
 double precoMedio = 0.0;
 
