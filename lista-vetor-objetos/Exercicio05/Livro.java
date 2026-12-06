@@ -1,12 +1,12 @@
 package Exercicio05;
-public class Livros {
+public class Livro {
     
 //Atributos
 private double preco;
 
 //Construtores
 
-public Livros(double preco){
+public Livro(double preco){
     this.preco = preco;
 }    
 
