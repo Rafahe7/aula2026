@@ -13,7 +13,7 @@ livro[4]= new Livro(25.00);
 
 //Aqui, eu apenas fiz a comparação comum e criei um contador acimaDe50 com int
 int acimaDe50 = 0;
-for(int i=0; i<livro.length;i++){
+for(int i=0; i<livro.length; i++){
 if(livro[i].getPreco()>50.00){
 acimaDe50++;
 }
