@@ -3,21 +3,19 @@ public class Exercicio08 {
 
 static int contarPorAutor(Livro[] livro, String autor){
 
-int contadorlivroDoAutor = 0;
+int contadorDoAutor = 0;
     for(int i=0; i<livro.length; i++){
         if(livro[i].getAutor().equals(autor)){
-            contadorlivroDoAutor++;
+            contadorDoAutor++;
         }
     }
-
-return contadorlivroDoAutor;
+return contadorDoAutor;
 }
 
 public static void main(String[] args) throws Exception {
 
 Livro[] livro = new Livro[5];
 
-//Coloquei o valor de cada um dos 5 livros do vetor
 livro[0]= new Livro("Machado de Assis","Memórias Póstumas");
 livro[1]= new Livro("Clarice Linspector","Dom casmurro");
 livro[2]= new Livro("Machado de Assis","Quincas Borba");
