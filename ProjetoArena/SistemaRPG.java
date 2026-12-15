@@ -24,7 +24,7 @@ public class SistemaRPG {
                 }
 
                 if (arena.buscar(nome) != -1) {
-                    System.out.println("Já existe personagem com esse nome.");
+                    System.out.println("Já existe um personagem com esse nome.");
                     continue;
                 }
 
