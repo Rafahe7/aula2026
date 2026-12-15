@@ -3,13 +3,13 @@ package ProjetoArena;
 public class Arqueiro extends Personagem {
     private int precisao;
 
-       public Arqueiro(String nome, int nivel, int precisao) {
-        super(nome, nivel, 50 + nivel* 10,5);
+    public Arqueiro(String nome, int nivel, int precisao) {
+        super(nome, nivel, 50 + nivel * 10, 5);
         this.precisao = precisao;
-       }
+    }
 
-       @Override
-       public int calcularDano() {
-        return getNivel()* 3 + precisao *3;
-       }
-       }
+    @Override
+    public int calcularDano() {
+        return getNivel() * 3 + precisao * 3;
+    }
+}
