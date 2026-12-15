@@ -18,13 +18,11 @@ public class SistemaRPG {
                 System.out.print("Digite seu nome: ");
                 String nome = sc.nextLine();
 
-                // Validação 1: Nome vazio
                 if (nome.isBlank()) {
                     System.out.println("O nome não pode estar vazio.");
                     continue;
                 }
 
-                // Validação 2: Nome repetido
                 if (arena.buscar(nome) != -1) {
                     System.out.println("Já existe personagem com esse nome.");
                     continue;
@@ -33,29 +31,26 @@ public class SistemaRPG {
                 System.out.print("Guerreiro, Arqueiro, Mago: ");
                 String classe = sc.nextLine();
 
-                // Validação 3: Classe válida
                 if (!classe.equals("Guerreiro") && !classe.equals("Arqueiro") && !classe.equals("Mago")) {
                     System.out.println("Classe inválida.");
                     continue;
                 }
 
-                System.out.print("Nível (maior que 0): ");
+                System.out.print("Nível (1 a 10): ");
                 int nivel = sc.nextInt();
                 sc.nextLine();
 
-                // Validação 4: Nível válido
-                if (nivel <= 0) {
-                    System.out.println("Nível deve ser maior que 0.");
+                if (nivel < 1 || nivel > 10) {
+                    System.out.println("Nível deve ser entre 1 e 10.");
                     continue;
                 }
 
-                System.out.print("Atributo principal (De 1 a 4): ");
+                System.out.print("Atributo principal (1 a 10): ");
                 int atributo = sc.nextInt();
                 sc.nextLine();
 
-                // Validação 5: Atributo válido
-                if (atributo < 1 || atributo > 4) {
-                    System.out.println("Atributo deve ser entre 1 e 4.");
+                if (atributo < 1 || atributo > 10) {
+                    System.out.println("Atributo deve ser entre 1 e 10.");
                     continue;
                 }
 
@@ -81,7 +76,6 @@ public class SistemaRPG {
                 System.out.print("Nome para buscar: ");
                 String nome = sc.nextLine();
 
-                // Validação 6: Nome de busca vazio
                 if (nome.isBlank()) {
                     System.out.println("Digite um nome para buscar.");
                     continue;
@@ -100,7 +94,6 @@ public class SistemaRPG {
                 System.out.print("Alvo: ");
                 String b = sc.nextLine();
 
-                // Validação 7: Nomes de ataques vazios
                 if (a.isBlank() || b.isBlank()) {
                     System.out.println("Atacante e alvo não podem ficar em branco.");
                     continue;
