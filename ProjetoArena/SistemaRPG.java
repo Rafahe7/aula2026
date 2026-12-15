@@ -9,48 +9,53 @@ public class SistemaRPG {
         int opcao = -1;
 
         while (opcao != 0) {
-            System.out.println("\n1 - Cadastrar | 2 - Listar | 3 - Buscar | 4 - Atacar | 5 - Relatório | 0 - Sair");
-            System.out.print("Opção: ");
+            System.out.println("\n=== ARENA RPG ===");
+            System.out.println("\n== MENU INICIAL ==");
+            System.out.println("1 - Cadastrar | 2 - Listar | 3 - Buscar | 4 - Atacar | 5 - Relatório | 0 - Sair");
+            System.out.println("\nEscolha uma das opções: ");
             opcao = sc.nextInt();
             sc.nextLine();
 
             if (opcao == 1) {
-                System.out.print("Digite seu nome: ");
-                String nome = sc.nextLine();
-
-                if (nome.isBlank()) {
-                    System.out.println("O nome não pode estar vazio.");
-                    continue;
-                }
-
-                if (arena.buscar(nome) != -1) {
-                    System.out.println("Já existe um personagem com esse nome.");
-                    continue;
-                }
-
-                System.out.print("Guerreiro, Arqueiro, Mago: ");
+                System.out.println("\nEscolha uma Classe ( Guerreiro, Arqueiro ou Mago ): ");
                 String classe = sc.nextLine();
-
                 if (!classe.equals("Guerreiro") && !classe.equals("Arqueiro") && !classe.equals("Mago")) {
-                    System.out.println("Classe inválida.");
+                    System.out.println("\nClasse inválida! ---> Observe se digitou corretamente e tente outra vez.");
                     continue;
                 }
 
-                System.out.print("Nível (1 a 10): ");
+                System.out.println("\nDê um nome ao seu personagem: ");
+                String nome = sc.nextLine();
+                if (nome.equals("")) {
+                    System.out.println("\nNome não pode ser vazio.");
+                    continue;
+                }
+                if (arena.buscar(nome) != -1) {
+                    System.out.println("\nNome já cadastrado na arena!");
+                    continue;
+                }
+
+                System.out.println("\nEscolha um nível de (1 a 10): ");
                 int nivel = sc.nextInt();
                 sc.nextLine();
-
                 if (nivel < 1 || nivel > 10) {
-                    System.out.println("Nível deve ser entre 1 e 10.");
+                    System.out.println("\nNível deve ser entre 1 e 10!");
                     continue;
                 }
 
-                System.out.print("Atributo principal (1 a 10): ");
+                String nomeAtributo = "";
+                if (classe.equals("Guerreiro"))
+                    nomeAtributo = "Força";
+                else if (classe.equals("Arqueiro"))
+                    nomeAtributo = "Precisão";
+                else if (classe.equals("Mago"))
+                    nomeAtributo = "Poder Mágico";
+
+                System.out.println("\nEscolha o nível do atributo " + nomeAtributo + " de (1 a 10): ");
                 int atributo = sc.nextInt();
                 sc.nextLine();
-
                 if (atributo < 1 || atributo > 10) {
-                    System.out.println("Atributo deve ser entre 1 e 10.");
+                    System.out.println("\n" + nomeAtributo + " deve ser entre 1 e 10!");
                     continue;
                 }
 
@@ -64,38 +69,37 @@ public class SistemaRPG {
                 }
 
                 if (arena.cadastrar(p)) {
-                    System.out.println("Cadastrado!");
+                    System.out.println("\nPersonagem Cadastrado no lugar " + (arena.buscar(nome) + 1) + ".");
                 } else {
-                    System.out.println("Arena cheia!");
+                    System.out.println("\nA arena lotada!");
                 }
 
             } else if (opcao == 2) {
                 arena.listar();
 
             } else if (opcao == 3) {
-                System.out.print("Nome para buscar: ");
+                System.out.println("\nDigite um nome para buscar: ");
                 String nome = sc.nextLine();
-
                 if (nome.isBlank()) {
-                    System.out.println("Digite um nome para buscar.");
+                    System.out.println("\nUm dos personagens não foram encontrados.");
                     continue;
                 }
 
                 int pos = arena.buscar(nome);
                 if (pos == -1) {
-                    System.out.println("Não encontrado.");
+                    System.out.println("\nPersonagem não foi encontrado.");
                 } else {
-                    System.out.println("Encontrado no lugar " + (pos + 1) + ".");
+                    System.out.println("\nEncontrado no lugar " + (pos + 1) + ".");
                 }
 
             } else if (opcao == 4) {
-                System.out.print("Atacante: ");
+                System.out.println("\nEscolha o atacante: ");
                 String a = sc.nextLine();
-                System.out.print("Alvo: ");
+                System.out.println("\nEscolha o alvo: ");
                 String b = sc.nextLine();
 
                 if (a.isBlank() || b.isBlank()) {
-                    System.out.println("Atacante e alvo não podem ficar em branco.");
+                    System.out.println("\nAtacante e alvo não podem ficar em branco.");
                     continue;
                 }
 
@@ -105,12 +109,11 @@ public class SistemaRPG {
                 arena.relatorio();
 
             } else if (opcao == 0) {
-                System.out.println("Saindo...");
+                System.out.println("\nSaindo...");
             } else {
-                System.out.println("Opção inválida.");
+                System.out.println("\nOpção inválida.");
             }
         }
-
         sc.close();
     }
 }
