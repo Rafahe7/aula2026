@@ -8,6 +8,10 @@ public class Mago extends Personagem {
         this.poderMagico = poderMagico;
     }
 
+    public int getPoderMagico() {
+        return poderMagico;
+    }
+
     @Override
     public int calcularDano() {
         return getNivel() * 2 + poderMagico * 4;
