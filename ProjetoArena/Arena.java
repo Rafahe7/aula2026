@@ -32,8 +32,8 @@ public class Arena {
     public void listar() {
         for (int i = 0; i < lugares.length; i++) {
             if (lugares[i] != null) {
-                Personagem p = lugares[i];
-                System.out.println("Lugar " + (i + 1) + ": " + p.getNome() + " | Vida: " + p.getVida() + "/" + p.getVidaInicial() + " | Defesa: " + p.getDefesa());
+                System.out.println("-----------------------------------------------------------------------------");
+                System.out.println("Lugar " + (i + 1) + " | " + lugares[i].toString());
             }
         }
     }
@@ -53,7 +53,8 @@ public class Arena {
         Personagem atacante = lugares[ia];
         Personagem alvo = lugares[ib];
 
-        int danoFinal = atacante.calcularDano() - alvo.getDefesa();
+        int danoBruto = atacante.calcularDano();
+        int danoFinal = danoBruto - alvo.getDefesa();
         if (danoFinal < 1) {
             danoFinal = 1;
         }
@@ -63,8 +64,11 @@ public class Arena {
         int danoReal = vidaAntes - alvo.getVida();
         totalDano += danoReal;
 
-        System.out.println(atacante.getNome() + " causou " + danoReal + " de dano em " + alvo.getNome() + ".");
-
+        System.out.println();
+        System.out.println(">>>>>>>>BATALHA!!!<<<<<<<<");
+        System.out.println(atacante.getNome() + " causou " + danoFinal + " de dano total em " + alvo.getNome()
+                + "\nVida atual de " + alvo.getNome() + ": " + alvo.getVida());
+        System.out.println(">>>>>>>>>>>>><<<<<<<<<<<<<");
         if (alvo.getVida() == 0) {
             if (alvo instanceof Guerreiro) {
                 derrotadosGuerreiro++;
@@ -86,9 +90,15 @@ public class Arena {
                 ativos++;
             }
         }
+
+        int livres = lugares.length - ativos;
+
         System.out.println("========= RELATÓRIO =========");
-        System.out.println("Dano total da batalha: " + totalDano);
-        System.out.println("Ativos na arena: " + ativos);
-        System.out.println("Guerreiros Derrotados: " + derrotadosGuerreiro + " || Arqueiros Derrotados: " + derrotadosArqueiro + " || Magos Derrotados: " + derrotadosMago);
+        System.out.println("Total de dano causado: " + totalDano);
+        System.out.println("Guerreiros derrotados: " + derrotadosGuerreiro);
+        System.out.println("Arqueiros derrotados: " + derrotadosArqueiro);
+        System.out.println("Magos derrotados: " + derrotadosMago);
+        System.out.println("Personagens na arena: " + ativos);
+        System.out.println("Lugares livres: " + livres);
     }
 }
