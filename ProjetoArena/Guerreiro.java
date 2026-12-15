@@ -8,6 +8,10 @@ public class Guerreiro extends Personagem {
         this.forca = forca;
     }
 
+    public int getForca() {
+        return forca;
+    }
+
     @Override
     public int calcularDano() {
         return getNivel() * 2 + forca * 3;
