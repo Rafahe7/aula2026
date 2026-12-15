@@ -8,6 +8,10 @@ public class Arqueiro extends Personagem {
         this.precisao = precisao;
     }
 
+    public int getPrecisao() {
+        return precisao;
+    }
+
     @Override
     public int calcularDano() {
         return getNivel() * 3 + precisao * 3;
