@@ -33,9 +33,7 @@ public class Arena {
         for (int i = 0; i < lugares.length; i++) {
             if (lugares[i] != null) {
                 Personagem p = lugares[i];
-                System.out.println("Lugar " + (i + 1) + ": " + p.getNome()
-                        + " | Vida: " + p.getVida() + "/" + p.getVidaInicial()
-                        + " | Defesa: " + p.getDefesa());
+                System.out.println("Lugar " + (i + 1) + ": " + p.getNome() + " | Vida: " + p.getVida() + "/" + p.getVidaInicial() + " | Defesa: " + p.getDefesa());
             }
         }
     }
@@ -67,7 +65,7 @@ public class Arena {
 
         System.out.println(atacante.getNome() + " causou " + danoReal + " de dano em " + alvo.getNome() + ".");
 
-        if (alvo.getVida() <= 0) {
+        if (alvo.getVida() == 0) {
             if (alvo instanceof Guerreiro) {
                 derrotadosGuerreiro++;
             } else if (alvo instanceof Arqueiro) {
@@ -91,8 +89,6 @@ public class Arena {
         System.out.println("========= RELATÓRIO =========");
         System.out.println("Dano total da batalha: " + totalDano);
         System.out.println("Ativos na arena: " + ativos);
-        System.out.println("Guerreiros Derrotados: " + derrotadosGuerreiro
-                + " || Arqueiros Derrotados: " + derrotadosArqueiro
-                + " || Magos Derrotados: " + derrotadosMago);
+        System.out.println("Guerreiros Derrotados: " + derrotadosGuerreiro + " || Arqueiros Derrotados: " + derrotadosArqueiro + " || Magos Derrotados: " + derrotadosMago);
     }
 }
