@@ -47,4 +47,10 @@ public class Personagem {
             }
         }
     }
+
+    @Override
+    public String toString() {
+        return getClass().getSimpleName() + " | " + nome + " | Nível: " + nivel + " | Vida: " + vida + "/" + vidaInicial
+                + " | Defesa: " + defesa;
+    }
 }
